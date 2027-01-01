@@ -1,4 +1,4 @@
-![桌面主页](screenshots/home.jpg) ![应用抽屉](screenshots/drawer.jpg)
+![设置页](screenshots/settings.png) ![深空桌面](screenshots/home-esports.png) ![樱花桌面](screenshots/home-sakura.png) ![星屿AI](screenshots/ai.png) ![应用抽屉](screenshots/drawer.jpg)
 
 # 星屿桌面 (Xingyu Launcher)
 
