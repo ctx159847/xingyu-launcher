@@ -1,3 +1,5 @@
+![桌面主页](screenshots/home.jpg) ![应用抽屉](screenshots/drawer.jpg)
+
 # 星屿桌面 (Xingyu Launcher)
 
 用 AI 做的 Android 手机桌面软件，当前版本 **1.37.0**。
